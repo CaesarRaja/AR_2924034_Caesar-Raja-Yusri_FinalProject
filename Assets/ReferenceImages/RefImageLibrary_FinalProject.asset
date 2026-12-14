@@ -21,9 +21,9 @@ MonoBehaviour:
       m_GuidLow: 4755080234905299749
       m_GuidHigh: 16500158219279014800
     m_SerializedTextureGuid:
-      m_GuidLow: 14120043445189679401
-      m_GuidHigh: 5689023470291514905
-    m_Size: {x: 0.15, y: 0.10521429}
+      m_GuidLow: 12007869158520858985
+      m_GuidHigh: 16306878104528118906
+    m_Size: {x: 0.15, y: 0.15}
     m_SpecifySize: 1
     m_Name: marker
     m_Texture: {fileID: 0}

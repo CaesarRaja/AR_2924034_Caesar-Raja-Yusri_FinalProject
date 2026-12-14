@@ -29,7 +29,10 @@ public class ARObjectController : MonoBehaviour
         GameObject found = GameObject.FindGameObjectWithTag(targetTag);
         if (found != null)
         {
-            targetObject = found.transform;
+            // Kalau model dibungkus dengan pivot (struktur AR_ModelRoot), pakai pivot-nya
+            // supaya rotasi/scale terjadi di tempat, bukan mengorbit dari titik root.
+            Transform pivot = found.transform.Find("ModelPivot");
+            targetObject = pivot != null ? pivot : found.transform;
         }
     }
 
